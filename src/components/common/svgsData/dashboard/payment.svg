@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-indian-rupee">
+  <!-- Top horizontal line -->
+  <line x1="8.25" y1="4.5" x2="18" y2="4.5"/>
+  <!-- Second horizontal line -->
+  <line x1="6" y1="8.25" x2="18" y2="8.25"/>
+  <!-- Main path for the rupee symbol -->
+  <path d="M16.022,20.25l-8.1-6.75H9c2.536,0,5.25-1.959,5.25-4.875S11.536,3.75,9,3.75H6v1.5h3c1.573,0,3.75,1.173,3.75,3.375S10.573,12,9,12H6v1.851L13.678,20.25H16.022z"/>
+</svg>

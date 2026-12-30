@@ -44,12 +44,12 @@ export const libraryData = {
     {
       id: 1,
       serialNumber: 50,
-      name: "Taruna Meena",
+      name: "Meera Joshi",
       gender: "Female",
-      dateOfBirth: "2000-12-22",
-      age: 25,
+      dateOfBirth: "2001-03-14",
+      age: 24,
       phone: "+91 8824495969",
-      email: "taruna.meena@example.com",
+      email: "meera.joshi@example.com",
       address: "Kota, Rajasthan",
       seatNumber: "A10",
       shift: "Full Day Shift",
@@ -65,7 +65,7 @@ export const libraryData = {
       admissionType: "Renew Admission",
       admissionDate: "2024-08-07",
       unpaidAmount: 0,
-      photo: "https://ui-avatars.com/api/?name=Taruna+Meena&size=200&background=ec4899"
+      photo: "https://ui-avatars.com/api/?name=Meera+Joshi&size=200&background=ec4899"
     },
     {
     id: 2,
@@ -330,12 +330,12 @@ export const libraryData = {
     {
       id: 12,
       serialNumber: 347,
-      name: "Rakhi Gautam",
+      name: "Kavita Rao",
       gender: "Female",
-      dateOfBirth: "1998-08-09",
-      age: 27,
+      dateOfBirth: "1999-05-02",
+      age: 26,
       phone: "+91 8234567890",
-      email: "rakhi.gautam@example.com",
+      email: "kavita.rao@example.com",
       address: "Kota, Rajasthan",
       seatNumber: "B5",
       shift: "Morning Shift",
@@ -351,7 +351,7 @@ export const libraryData = {
       admissionType: "Renew Admission",
       admissionDate: "2024-05-15",
       unpaidAmount: 600,
-      photo: "https://ui-avatars.com/api/?name=Rakhi+Gautam&size=200&background=ec4899"
+      photo: "https://ui-avatars.com/api/?name=Kavita+Rao&size=200&background=ec4899"
     }
     // TODO: Add remaining 56 students from your app.js file here
     // Copy them exactly as they appear in your original data
@@ -359,7 +359,7 @@ export const libraryData = {
   recentActivities: [
     {
       type: "payment",
-      message: "Taruna Meena paid ₹10000 via UPI",
+      message: "Meera Joshi paid ₹10000 via UPI",
       timestamp: "2 mins ago",
       color: "payment"
     },
